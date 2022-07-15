@@ -8,7 +8,7 @@
 [![License: AGPL
 v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![GitHub release (latest by
-date)](https://img.shields.io/github/v/release/YixiBio/qPCRstat?label=latest&logo=release)](https://github.com/YixiBio/qPCRstat/releases/latest/)
+date)](https://img.shields.io/github/v/release/YixiBio/qPCRstat?label=latest%20stable&logo=release)](https://github.com/YixiBio/qPCRstat/releases/latest/)
 ![GitHub Release
 Date](https://img.shields.io/github/release-date/YixiBio/qPCRstat?logo=release-date)
 
